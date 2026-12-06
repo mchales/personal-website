@@ -137,53 +137,6 @@ export function HomeMyExperience() {
                   reliable systems for production customers.
                 </Typography>
               </m.div>
-              <m.div variants={varFade().inUp}>
-                <Typography variant="h4"> Contact</Typography>
-              </m.div>
-
-              <m.div variants={varFade().inUp}>
-                <Typography variant="body1">
-                  If you are interested in hiring me, contact me at:{' '}
-                  <Link
-                    href="mailto:seanryanmchale@gmail.com"
-                    sx={{
-                      textDecoration: 'none',
-                      color: theme.palette.primary.main,
-                      fontWeight: 'bold',
-                      transition: 'none',
-                      '&:hover': {
-                        color: theme.palette.primary.dark,
-                        transition: 'none',
-                      },
-                    }}
-                  >
-                    seanryanmchale@gmail.com
-                  </Link>
-                </Typography>
-              </m.div>
-              <m.div variants={varFade().inUp}>
-                <Typography variant="body1" sx={{ mt: 1 }}>
-                  You can also download my resume here:{' '}
-                  <Link
-                    href="/assets/sean-mchale-resume.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    download
-                    sx={{
-                      textDecoration: 'none',
-                      color: theme.palette.primary.main,
-                      fontWeight: 'bold',
-                      transition: 'none',
-                      '&:hover': {
-                        color: theme.palette.primary.dark,
-                        transition: 'none',
-                      },
-                    }}
-                  >
-                    Download Resume
-                  </Link>
-                </Typography>
-              </m.div>
             </Stack>
           </Grid>
 

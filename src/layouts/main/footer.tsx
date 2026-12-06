@@ -34,7 +34,7 @@ export function Footer({ layoutQuery, sx, ...other }: FooterProps) {
         </Typography>
         <Stack spacing={3} alignItems="center">
           <Box gap={2.5} display="flex" justifyContent="center">
-            {['linkedin', 'github', 'gmail'].map((platform) => (
+            {['linkedin', 'github'].map((platform) => (
               <Box key={platform}>
                 {platform === 'linkedin' && (
                   <a
@@ -52,22 +52,6 @@ export function Footer({ layoutQuery, sx, ...other }: FooterProps) {
                 )}
                 {platform === 'github' && (
                   <a href="https://github.com/mchales" target="_blank" rel="noopener noreferrer">
-                    <Box
-                      component="img"
-                      alt={platform}
-                      src={`${CONFIG.assetsDir}/assets/icons/platforms/ic-${platform}.svg`}
-                      sx={{ width: 24, height: 24 }}
-                    />
-                  </a>
-                )}
-                {platform === 'gmail' && (
-                  <a
-                    href="#"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      window.open('mailto:seanryanmchale@gmail.com', '_blank');
-                    }}
-                  >
                     <Box
                       component="img"
                       alt={platform}
